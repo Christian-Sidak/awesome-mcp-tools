@@ -113,6 +113,7 @@ MCP is an open protocol that standardizes how AI applications connect to externa
 ### Design and UI
 
 - [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - MCP server that provides Figma layout information to AI coding agents. Bridge your designs directly into Cursor or other AI editors. ![GitHub Repo stars](https://img.shields.io/github/stars/GLips/Figma-Context-MCP?style=flat)
+- [Kling AI MCP](https://github.com/klingai-tech/claude-plugin) - Official Kling AI OAuth 2.1 Streamable HTTP MCP connector and skills for generating videos, UI visuals, storyboards, and motion assets. ![GitHub Repo stars](https://img.shields.io/github/stars/klingai-tech/claude-plugin?style=flat)
 
 ### Documents and Knowledge
 
