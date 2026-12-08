@@ -89,6 +89,7 @@ MCP is an open protocol that standardizes how AI applications connect to externa
 - [MCP Server Chart](https://github.com/antvis/mcp-server-chart) - Visualization MCP server with 25+ chart types using AntV. Great for chart generation and data analysis. ![GitHub Repo stars](https://img.shields.io/github/stars/antvis/mcp-server-chart?style=flat)
 - [Magic MCP](https://github.com/21st-dev/magic-mcp) - Like v0 but in your IDE. 21st.dev's MCP server for working with frontend components. ![GitHub Repo stars](https://img.shields.io/github/stars/21st-dev/magic-mcp?style=flat)
 - [Shadcn UI MCP](https://github.com/Jpisnice/shadcn-ui-mcp-server) - MCP server providing context about shadcn/ui component structure, usage, and installation for React, Svelte, Vue, and React Native. ![GitHub Repo stars](https://img.shields.io/github/stars/Jpisnice/shadcn-ui-mcp-server?style=flat)
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP pair (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT screening with zero crypto-withdrawal endpoints.
 
 ### Cloud and Infrastructure
 
