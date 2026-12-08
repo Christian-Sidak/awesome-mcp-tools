@@ -95,6 +95,7 @@ MCP is an open protocol that standardizes how AI applications connect to externa
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Official MCP servers for AWS services. ![GitHub Repo stars](https://img.shields.io/github/stars/awslabs/mcp?style=flat)
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) - MCP server for managing Cloudflare services. ![GitHub Repo stars](https://img.shields.io/github/stars/cloudflare/mcp-server-cloudflare?style=flat)
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - MCP server for Grafana, enabling AI-assisted dashboard management and monitoring. ![GitHub Repo stars](https://img.shields.io/github/stars/grafana/mcp-grafana?style=flat)
+- [A2A Paid Gateway](https://a2a.intelliliving.kr) - Hosted MCP and A2A gateway that meters skill calls against prepaid credits, with a free trial key and `402` responses when credit runs out.
 
 ### Communication and Messaging
 
