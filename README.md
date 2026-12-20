@@ -158,6 +158,7 @@ These applications natively support MCP as a client, letting you connect MCP ser
 - [Continue](https://github.com/continuedev/continue) - Open-source AI code assistant with MCP support. Works in VS Code and JetBrains. ![GitHub Repo stars](https://img.shields.io/github/stars/continuedev/continue?style=flat)
 - [Cursor](https://cursor.com/) - AI-powered code editor with built-in MCP client support.
 - [Windsurf](https://windsurf.com/) - AI-powered IDE with MCP integration.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [5ire](https://github.com/nanbingxyz/5ire) - Cross-platform desktop AI assistant and MCP client compatible with major LLM providers. ![GitHub Repo stars](https://img.shields.io/github/stars/nanbingxyz/5ire?style=flat)
 - [Osaurus](https://github.com/osaurus-ai/osaurus) - Native macOS AI agent harness supporting any model, persistent memory, and autonomous execution via MCP. ![GitHub Repo stars](https://img.shields.io/github/stars/osaurus-ai/osaurus?style=flat)
 - [OpenSumi](https://github.com/opensumi/core) - Framework for building AI-native IDE products with MCP client support. ![GitHub Repo stars](https://img.shields.io/github/stars/opensumi/core?style=flat)
