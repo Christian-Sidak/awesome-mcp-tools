@@ -109,6 +109,7 @@ MCP is an open protocol that standardizes how AI applications connect to externa
 - [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) - MCP server for interacting with Neon serverless PostgreSQL - management API and database operations. ![GitHub Repo stars](https://img.shields.io/github/stars/neondatabase/mcp-server-neon?style=flat)
 - [ClickHouse MCP](https://github.com/ClickHouse/mcp-clickhouse) - Connect ClickHouse to your AI assistants for analytics and data exploration. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/mcp-clickhouse?style=flat)
 - [Excel MCP Server](https://github.com/haris-musa/excel-mcp-server) - MCP server for Excel file manipulation - read, write, and transform spreadsheet data. ![GitHub Repo stars](https://img.shields.io/github/stars/haris-musa/excel-mcp-server?style=flat)
+- [Leadsets MCP](https://github.com/leadsets/leadsets-mcp) - Remote MCP server for B2B people and company search, contact enrichment, email verification, and website scraping. ![GitHub Repo stars](https://img.shields.io/github/stars/leadsets/leadsets-mcp?style=flat)
 
 ### Design and UI
 
